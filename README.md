@@ -10,11 +10,11 @@ Recently completed a Master's Degree in Mathematical Engineering and Computing.
 
 ## Featured Projects
 
-### Satellite Water Stress Detection
+<!--### Satellite Water Stress Detection
 
 Exploratory analysis of crop water stress using Sentinel-2 satellite imagery, spectral indices such as NDMI, NDVI and SAVI, and spatial anomaly detection.
 
-[View repository](https://github.com/marespcue1/satellite-water-stress-detection)
+[View repository](https://github.com/marespcue1/satellite-water-stress-detection)-->
 
 ### Hybrid Momentum Anomaly Detection
 
